@@ -1,0 +1,14 @@
+spring.application.name: archunit
+spring:
+  main:
+    banner-mode: off
+  datasource:
+    url: jdbc:postgresql://localhost:1234/db
+    username: user
+    password: password
+    hikari:
+      connectionTimeout: 300
+      maximumPoolSize: 5    
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    generate-ddl: false
